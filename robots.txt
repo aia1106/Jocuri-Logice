@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aia1106.github.io/Jocuri-Logice/sitemap.xml
